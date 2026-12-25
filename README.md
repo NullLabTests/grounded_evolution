@@ -4,12 +4,9 @@
 
 **Prompt evolution grounded in real code execution — not just keyword matching.**
 
-[![Status: Active](https://img.shields.io/badge/status-active-success?style=flat-square&logo=github)](https://github.com/NullLabTests/grounded_evolution)
+[![Status: Research prototype](https://img.shields.io/badge/status-research%20prototype-yellow?style=flat-square)](https://github.com/NullLabTests/grounded_evolution)
 [![License: MIT](https://img.shields.io/badge/License-MIT-67ac09?style=flat-square)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-007ec6?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![Generations](https://img.shields.io/badge/Generations-218-8b5cf6?style=flat-square)](#results)
-[![Best Score](https://img.shields.io/badge/Best%20Score-1000%2F1000-22c55e?style=flat-square)](#results)
-[![Population](https://img.shields.io/badge/Population-218%20prompts-f59e0b?style=flat-square)](#results)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)](CONTRIBUTING.md)
 
 [Overview](#overview) •
@@ -193,6 +190,9 @@ graph LR
 ```
 
 ### Score Trajectory
+
+> Historical lexical-only run from an earlier snapshot, shown on the lexical
+> 0–1000 scale. Current status is reported separately in the sidebar above.
 
 ```mermaid
 xychart-beta
